@@ -1,0 +1,89 @@
+/* ===== TodoForm ===== */
+.todo-form {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.todo-form__input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  transition: border-color 0.2s;
+}
+
+.todo-form__input:focus {
+  outline: none;
+  border-color: #4caf50;
+}
+
+.todo-form__button {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.todo-form__button:hover {
+  background-color: #45a049;
+}
+
+/* ===== TodoList ===== */
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* ===== TodoItem ===== */
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+  transition: background-color 0.2s;
+}
+
+.todo-item:hover {
+  background-color: #f1f1f1;
+}
+
+.todo-item__checkbox {
+  width: 1.2rem;
+  height: 1.2rem;
+  cursor: pointer;
+}
+
+.todo-item__text {
+  flex: 1;
+  font-size: 1rem;
+}
+
+.todo-item__text--completed {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.todo-item__delete {
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+.todo-item__delete:hover {
+  background-color: #e60000;
+}

@@ -1,0 +1,66 @@
+/* ===== ArticleList ===== */
+.article-list {
+  list-style: none;
+  padding: 0;
+}
+
+.article-list__item {
+  margin: 1rem 0;
+  padding: 0.75rem;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  transition: transform 0.1s;
+}
+
+.article-list__item:hover {
+  transform: translateX(4px);
+}
+
+.article-list__link {
+  text-decoration: none;
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #1e3c72;
+}
+
+.article-list__link:hover {
+  text-decoration: underline;
+  color: #0f2b4f;
+}
+
+/* ===== ArticleDetail ===== */
+.article-detail {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.article-detail__title {
+  font-size: 2rem;
+  color: #1e3c72;
+  margin-bottom: 1rem;
+}
+
+.article-detail__content {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #333;
+  margin-bottom: 2rem;
+}
+
+.article-detail__back {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #f0f0f0;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  color: #1e3c72;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.article-detail__back:hover {
+  background-color: #e0e0e0;
+}
